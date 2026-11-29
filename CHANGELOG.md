@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0
+## 1.3.1
 
-- Align the provider request identity with @ai-sdk/moonshotai 3.0.95 after comparing source, declarations and matching-release tests against 3.0.93. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible request-header update. Requires SwiftAIOpenAICompatible 1.4.0 for the public image model conformance introduced in Core 1.6.0.
+- Moonshot’s explicit catalog keeps its sampling, tool-choice, dynamic-tool, structured-output and reasoning request policies for known and custom IDs. Refresh the native npm request identity. Reviewed npm @ai-sdk/moonshotai 3.0.95 to 3.0.97. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
+  Compatibility: Source-compatible user-agent refresh. Documented model IDs and request behavior are unchanged.
