@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-moonshotai",
-  "version": "1.3.1",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.4.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.6.0"
+      "from": "1.9.0"
     },
     {
       "package": "swift-ai-openai-compatible",
@@ -21,28 +21,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Moonshot’s explicit catalog keeps its sampling, tool-choice, dynamic-tool, structured-output and reasoning request policies for known and custom IDs. Refresh the native npm request identity. Reviewed npm @ai-sdk/moonshotai 3.0.95 to 3.0.97. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible user-agent refresh. Documented model IDs and request behavior are unchanged."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/moonshotai 3.0.100.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-moonshotai",
   "upstream": [
     {
       "name": "@ai-sdk/moonshotai",
-      "reviewedVersion": "3.0.97",
+      "reviewedVersion": "3.0.100",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.moonshotAI`, `MoonshotLanguageModel`, `MoonshotAIProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.moonshotAI`, `MoonshotLanguageModel`, `MoonshotAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-qFLM5VtxGKEEExSlolmB0l0g3/f7hcVeECNfYpK5MSfqqnkItlXBapXkv18eXBq+oZwBo3mAOivfft+v4v1QBw==",
-      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.97",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-enlkHZLIPc991oleMpQcutsLAUxbXinri06M4G0nW/hxBE+gNrHVW4K0ly35ywSuMt8y4CXTQokbkhZcWO02xw==",
+      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.100",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -61,7 +61,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Porting/map.json",
-      "sha256": "95fcda88c2b3a779ca8bff2307c524ca40f1d16bd19e7b18899f5ea801a3a7bc"
+      "sha256": "4aec2ac75b9f112da9396be90c251880388474f8976cc60f9fc16cdf559c4377"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/README.md",
@@ -73,11 +73,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/MoonshotAIProvider.swift",
-      "sha256": "783c7c0a328cb530e4ccbe41c13bec6cc68a3c5b99a3177daad01c1760abbfd6"
+      "sha256": "2b6c5ac0f41a20437ca02b3262ea185c0e85e3f63765102dcc52756f83f344a9"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/OpenAICompatibleChatMoonshot.swift",
       "sha256": "13f10b705562f94b5681cd3f382d360017d04487bbb5a1f13bf4642dfa3adcd3"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/PublishedModelCapabilities.swift",
+      "sha256": "0221d773b85edefaf09488fb7c535e072f095bd85f59f9ee58d29ff0c06d46af"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/FixtureDownloadTransport.swift",
@@ -89,7 +93,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/MoonshotAIProviderTests.swift",
-      "sha256": "3caba55423403dab7db14277596bcbcfd63d44ed4101da08a38f5ac7b6431c7e"
+      "sha256": "6838d4bb84b65efc44aa8c7b372f3ba05eb7b44abcc203163e869bf83ee187f0"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/MoonshotAIProviderUpstreamTests.swift",

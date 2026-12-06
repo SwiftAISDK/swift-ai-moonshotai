@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "SwiftAIMoonshotAI", targets: ["SwiftAIMoonshotAI"])
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.6.0"),
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.9.0"),
         .package(url: "https://github.com/SwiftAISDK/swift-ai-openai-compatible.git", from: "1.4.0")
     ],
     targets: [

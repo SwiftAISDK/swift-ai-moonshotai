@@ -26,7 +26,8 @@
     "sources": [
       "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/MoonshotAIChatLanguageModel.swift",
       "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/MoonshotAIProvider.swift",
-      "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/OpenAICompatibleChatMoonshot.swift"
+      "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/OpenAICompatibleChatMoonshot.swift",
+      "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/FixtureDownloadTransport.swift",
