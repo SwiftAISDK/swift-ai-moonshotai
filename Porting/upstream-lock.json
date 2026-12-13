@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/moonshotai",
-      "reviewedVersion": "3.0.100",
+      "reviewedVersion": "3.0.104",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.moonshotAI`, `MoonshotLanguageModel`, `MoonshotAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.moonshotAI`, `MoonshotLanguageModel`, `MoonshotAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-enlkHZLIPc991oleMpQcutsLAUxbXinri06M4G0nW/hxBE+gNrHVW4K0ly35ywSuMt8y4CXTQokbkhZcWO02xw==",
-      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.100",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-h024CwfaHBq7cklEpeyLNwgzfEAqWQCZMu3kvJw7z++kqLYrsDZF35eKyahAdGbatFfa6uvKeArO0oc6mlGC3Q==",
+      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.104",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/moonshotai request identity to 3.0.104."
     }
   ]
 }

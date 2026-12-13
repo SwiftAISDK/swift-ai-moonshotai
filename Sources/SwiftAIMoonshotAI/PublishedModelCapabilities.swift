@@ -5,7 +5,7 @@ public func moonshotaiModelCapabilities(_ modelID: String) -> AIModelCapabilityD
     publishedModelCatalog.description(for: modelID)
 }
 
-// Source: @ai-sdk/moonshotai@3.0.100 published model capability lookup.
+// Source: @ai-sdk/moonshotai@3.0.104 published model capability lookup.
 private let publishedModelCatalog = try! AIModelCapabilityCatalog(
     provider: "moonshotai",
     groupsJSON: #"""
