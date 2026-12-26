@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-moonshotai",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.4.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/moonshotai request identity to 3.0.104.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/moonshotai request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-moonshotai",
   "upstream": [
     {
       "name": "@ai-sdk/moonshotai",
-      "reviewedVersion": "3.0.104",
+      "reviewedVersion": "3.0.111",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.moonshotAI`, `MoonshotLanguageModel`, `MoonshotAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-moonshotai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.104 to 3.0.111.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-h024CwfaHBq7cklEpeyLNwgzfEAqWQCZMu3kvJw7z++kqLYrsDZF35eKyahAdGbatFfa6uvKeArO0oc6mlGC3Q==",
-      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.104",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-9gpTxie6sGznuJpKX5F6TaB30OT2EG5sRE4dMGeZ5zD+UDQWg3POMEY1UvXPzhG0igANI38mfDhwQfVK1KYTqQ==",
+      "sourceRef": "npm:@ai-sdk/moonshotai@3.0.111",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/moonshotai request identity to 3.0.104."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -73,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/MoonshotAIProvider.swift",
-      "sha256": "a3fb5042a4af2bc4227bef379e67fb2cd7392a2a6823b2202b19f194e131b3e3"
+      "sha256": "c180cd769e836e394e6682c8b1a3d87fb01abb025624398da1832d584b3074e0"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Sources/SwiftAIMoonshotAI/OpenAICompatibleChatMoonshot.swift",
@@ -93,7 +93,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/MoonshotAIProviderTests.swift",
-      "sha256": "ae0f15a83af9e6bde8ffddaeb60cb16553e11dee30d58e4359cf7ce75884a6b5"
+      "sha256": "95dd8cc71e935ad409a90995a89ed802c78debef29c9512d1ba9e216f367fcba"
     },
     {
       "canonicalPath": "Packages/swift-ai-moonshotai/Tests/SwiftAIMoonshotAITests/MoonshotAIProviderUpstreamTests.swift",
